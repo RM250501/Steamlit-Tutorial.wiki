@@ -2,6 +2,14 @@
 ## Streamlit チュートリアル説明資料
 
 ---
+### 0. 各種インポート
+---
+```python
+import streamlit as st
+import pandas as pd
+import numpy as np
+```
+---
 ### 1. テキスト表示コンポーネント
 ---
 | ウィジェット名 | 用途　|
@@ -22,7 +30,6 @@
 タイトルの表示
 
 ```python
-import streamlit as st
 st.title("streamlit 説明資料")
 ```
 
@@ -97,13 +104,10 @@ st.write("自動で型を判別")
 動的なテーブルを表示
 
 ```python
-import pandas as pd
-import streamlit as st
-
 df = pd.DataFrame({
     "名前": ["Alice", "Bob", "Charlie"],
     "点数": [85, 92, 78]
-})
+    })
 st.dataframe(df)
 ```
 
@@ -124,8 +128,6 @@ st.table(df)
 簡単にグラフを表示
 
 ```python
-import numpy as np
-
 chart_data = pd.DataFrame(
     np.random.randn(20, 3),
     columns=["A", "B", "C"]
