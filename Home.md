@@ -369,3 +369,4 @@ st.toast("保存が完了しました。")
 レイアウト | st.columns(), st.sidebar(), st.expander(), st.tabs(), st.container() | コンテンツの配置や構造を整える
 ステータス表示 | st.progress(), st.spinner(), st.success(), st.warning(), st.error(), st.info(), st.toast() | 処理状況や通知を表示
 ---
+###### ※サンプルコードには生成AIを利用しています。
